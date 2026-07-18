@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dr. Raghavendra | Academic & Researcher</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy:   #1B3A6B;
+    --navy-dark: #122952;
+    --gold:   #C9A84C;
+    --gold-light: #E8C96A;
+    --white:  #FFFFFF;
+    --off-white: #F7F8FB;
+    --text:   #1A1A2E;
+    --muted:  #5A6A85;
+    --border: #DDE3EE;
+    --link:   #2563EB;
+    --section-alt: #F0F4FA;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--navy-dark);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2.5rem;
+    height: 62px;
+    box-shadow: 0 2px 12px rgba(0,0,0,.3);
+  }
+  .nav-brand {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: .03em;
+    text-decoration: none;
+  }
+  .nav-links { display: flex; gap: 1.6rem; list-style: none; }
+  .nav-links a {
+    color: rgba(255,255,255,.82);
+    text-decoration: none;
+    font-size: .84rem;
+    font-weight: 500;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    transition: color .2s;
+  }
+  .nav-links a:hover { color: var(--gold-light); }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 55%, #2A5298 100%);
+    color: white;
+    padding: 5rem 2.5rem 4.5rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    border: 2px solid rgba(201,168,76,.18);
+    pointer-events: none;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: -40px;
+    width: 240px; height: 240px;
+    border-radius: 50%;
+    border: 2px solid rgba(201,168,76,.12);
+    pointer-events: none;
+  }
+  .hero-inner { max-width: 900px; margin: 0 auto; position: relative; }
+  .hero-tag {
+    display: inline-block;
+    background: rgba(201,168,76,.18);
+    color: var(--gold-light);
+    border: 1px solid rgba(201,168,76,.35);
+    border-radius: 4px;
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    padding: .25rem .85rem;
+    margin-bottom: 1.2rem;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.2rem, 5vw, 3.4rem);
+    font-weight: 700;
+    line-height: 1.12;
+    margin-bottom: .6rem;
+    letter-spacing: -.01em;
+  }
+  .hero-subtitle {
+    font-size: 1.05rem;
+    color: rgba(255,255,255,.78);
+    font-weight: 400;
+    margin-bottom: 1.8rem;
+    max-width: 640px;
+  }
+  .hero-contacts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .hero-contacts a {
+    display: flex;
+    align-items: center;
+    gap: .4rem;
+    color: rgba(255,255,255,.82);
+    text-decoration: none;
+    font-size: .84rem;
+    transition: color .2s;
+  }
+  .hero-contacts a:hover { color: var(--gold-light); }
+  .hero-contacts .icon {
+    width: 16px; height: 16px;
+    opacity: .75;
+    flex-shrink: 0;
+  }
+  .hero-ids {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-top: .5rem;
+  }
+  .id-badge {
+    background: rgba(255,255,255,.1);
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 20px;
+    font-size: .74rem;
+    color: rgba(255,255,255,.75);
+    padding: .2rem .75rem;
+  }
+
+  /* ── STATS RIBBON ── */
+  .stats-ribbon {
+    background: var(--gold);
+    padding: 1.6rem 2.5rem;
+  }
+  .stats-grid {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    text-align: center;
+  }
+  .stat-item { color: var(--navy-dark); }
+  .stat-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.1;
+    display: block;
+  }
+  .stat-label {
+    font-size: .74rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .07em;
+    opacity: .8;
+  }
+
+  /* ── SECTIONS ── */
+  .section { padding: 4rem 2.5rem; }
+  .section:nth-child(even) { background: var(--section-alt); }
+  .section-inner { max-width: 900px; margin: 0 auto; }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2.2rem;
+  }
+  .section-number {
+    font-family: 'Playfair Display', serif;
+    font-size: .85rem;
+    font-weight: 700;
+    color: var(--gold);
+    background: var(--navy);
+    padding: .2rem .65rem;
+    border-radius: 3px;
+    letter-spacing: .06em;
+  }
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--navy);
+    letter-spacing: -.01em;
+  }
+
+  /* ── OBJECTIVE ── */
+  .objective-box {
+    background: var(--white);
+    border-left: 4px solid var(--gold);
+    padding: 1.4rem 1.6rem;
+    border-radius: 0 6px 6px 0;
+    font-size: .95rem;
+    color: var(--muted);
+    line-height: 1.8;
+    box-shadow: 0 2px 10px rgba(0,0,0,.05);
+  }
+
+  /* ── EXPERIENCE CARDS ── */
+  .exp-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.5rem 1.6rem;
+    margin-bottom: 1.2rem;
+    position: relative;
+    transition: box-shadow .2s;
+  }
+  .exp-card:hover { box-shadow: 0 4px 18px rgba(27,58,107,.1); }
+  .exp-card .role {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: .25rem;
+  }
+  .exp-card .institution {
+    font-size: .88rem;
+    color: var(--muted);
+    margin-bottom: .5rem;
+  }
+  .exp-card .period {
+    display: inline-block;
+    background: var(--section-alt);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font-size: .75rem;
+    font-weight: 600;
+    color: var(--navy);
+    padding: .15rem .6rem;
+    margin-bottom: .7rem;
+  }
+  .exp-card .subjects {
+    font-size: .83rem;
+    color: var(--muted);
+  }
+  .exp-card .subjects strong { color: var(--text); }
+  .tag-list { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .6rem; }
+  .tag {
+    background: var(--section-alt);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    font-size: .72rem;
+    font-weight: 500;
+    color: var(--navy);
+    padding: .15rem .65rem;
+  }
+  .tag.gold {
+    background: rgba(201,168,76,.12);
+    border-color: rgba(201,168,76,.35);
+    color: #7A6020;
+  }
+
+  /* ── EDUCATION ── */
+  .edu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.1rem;
+  }
+  .edu-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.2rem 1.3rem;
+    transition: box-shadow .2s;
+  }
+  .edu-card:hover { box-shadow: 0 4px 14px rgba(27,58,107,.08); }
+  .edu-card .degree {
+    font-weight: 600;
+    font-size: .95rem;
+    color: var(--navy);
+    margin-bottom: .2rem;
+  }
+  .edu-card .college { font-size: .82rem; color: var(--muted); margin-bottom: .5rem; }
+  .edu-card .meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: .77rem;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    padding-top: .5rem;
+    margin-top: .5rem;
+  }
+  .edu-card .year { font-weight: 600; color: var(--navy); }
+
+  /* ── PUBLICATIONS ── */
+  .pub-item {
+    border-bottom: 1px solid var(--border);
+    padding: 1.2rem 0;
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: .75rem;
+    align-items: start;
+  }
+  .pub-item:last-child { border-bottom: none; }
+  .pub-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--gold);
+    text-align: right;
+    line-height: 1.4;
+  }
+  .pub-title {
+    font-weight: 600;
+    font-size: .9rem;
+    color: var(--navy);
+    margin-bottom: .2rem;
+    line-height: 1.45;
+  }
+  .pub-authors { font-size: .8rem; color: var(--muted); margin-bottom: .4rem; }
+  .pub-meta { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+  .pub-link {
+    font-size: .75rem;
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .pub-link:hover { text-decoration: underline; }
+
+  /* ── SKILLS ── */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+  }
+  .skill-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.2rem;
+  }
+  .skill-card .skill-title {
+    font-size: .75rem;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    font-weight: 600;
+    color: var(--muted);
+    margin-bottom: .65rem;
+  }
+
+  /* ── EVENTS ── */
+  .event-item {
+    display: flex;
+    gap: 1rem;
+    padding: .9rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .event-item:last-child { border-bottom: none; }
+  .event-dot {
+    width: 9px; height: 9px;
+    background: var(--gold);
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 7px;
+  }
+  .event-text { font-size: .87rem; color: var(--text); line-height: 1.65; }
+
+  /* ── CONTACT ── */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 1rem;
+  }
+  .contact-item {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.1rem 1.3rem;
+    display: flex;
+    align-items: center;
+    gap: .85rem;
+  }
+  .contact-icon {
+    width: 36px; height: 36px;
+    background: var(--navy);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .contact-icon svg { width: 16px; height: 16px; fill: white; }
+  .contact-label { font-size: .72rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .07em; }
+  .contact-value { font-size: .86rem; color: var(--navy); font-weight: 500; }
+  .contact-value a { color: var(--link); text-decoration: none; }
+  .contact-value a:hover { text-decoration: underline; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy-dark);
+    color: rgba(255,255,255,.55);
+    text-align: center;
+    padding: 1.5rem;
+    font-size: .8rem;
+  }
+  footer span { color: var(--gold); }
+
+  /* ── DIVIDER ── */
+  .gold-line {
+    width: 48px;
+    height: 3px;
+    background: var(--gold);
+    border-radius: 2px;
+    margin-bottom: 1.5rem;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 680px) {
+    nav { padding: 0 1.2rem; }
+    .nav-links { display: none; }
+    .section { padding: 3rem 1.2rem; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .hero { padding: 3.5rem 1.2rem 3rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-brand" href="#">Dr. Raghavendra</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <span class="hero-tag">Academic &amp; Researcher</span>
+    <h1>Dr. Raghavendra</h1>
+    <p class="hero-subtitle">
+      Research Associate, ICSSR-funded Project · CMS Business School, JAIN (Deemed-to-be-University), Bangalore<br>
+      Commerce · Management · Entrepreneurship · Sustainability Research
+    </p>
+    <div class="hero-contacts">
+      <a href="mailto:dr.raghavendra23@gmail.com">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+        dr.raghavendra23@gmail.com
+      </a>
+      <a href="tel:+919844817479">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+        +91-9844817479
+      </a>
+      <a href="https://www.linkedin.com/in/dr-raghavendra-899082114" target="_blank">
+        <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn Profile
+      </a>
+      <a href="https://orcid.org/0000-0002-2130-2476" target="_blank">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+        ORCID: 0000-0002-2130-2476
+      </a>
+    </div>
+    <div class="hero-ids">
+      <span class="id-badge">Scopus Author ID: 60623830600</span>
+      <span class="id-badge">SciProfiles: 4119696</span>
+      <span class="id-badge">NET Qualified (Lifetime)</span>
+      <span class="id-badge">KSET Qualified (Lifetime)</span>
+    </div>
+  </div>
+</section>
+
+<!-- STATS RIBBON -->
+<div class="stats-ribbon">
+  <div class="stats-grid">
+    <div class="stat-item">
+      <span class="stat-number">8+</span>
+      <span class="stat-label">Years Teaching</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">19</span>
+      <span class="stat-label">Publications</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">3</span>
+      <span class="stat-label">Scopus Indexed</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">2</span>
+      <span class="stat-label">ICSSR Projects</span>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT / OBJECTIVE -->
+<section class="section" id="about">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <h2>Career Objective</h2>
+    </div>
+    <div class="objective-box">
+      To contribute meaningfully to higher education, research, and academic publication by applying teaching experience, research skills, and subject knowledge in Commerce, Management, Entrepreneurship, and sustainability-oriented research. Keen to work with a supportive academic or research institution that encourages quality teaching, active research, Scopus-indexed publications, collaborative projects, innovation, and continuous academic development.
+    </div>
+
+    <div style="margin-top:2.2rem">
+      <div class="gold-line"></div>
+      <h3 style="font-family:'Playfair Display',serif; font-size:1.15rem; color:var(--navy); margin-bottom:1rem;">Profile Summary</h3>
+      <p style="color:var(--muted); line-height:1.85; font-size:.92rem;">
+        An academic and researcher with more than eight years of teaching experience in Commerce and Business Administration, having taught undergraduate and postgraduate students in M.Com, B.Com, and BBA programmes. PhD completed from Mangalore University on the role of education in entrepreneurship development. Currently working as a Research Associate on an ICSSR-funded project at CMS Business School, JAIN (Deemed-to-be-University), Bangalore. Experienced in literature review, questionnaire preparation, data collection, statistical analysis (PLS-SEM, SPSS, SPSS AMOS), report writing, and research publication. Author of 19 research publications, including contributions to Scopus Q1/Q2 and Web of Science indexed journals.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section" id="experience">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <h2>Experience</h2>
+    </div>
+
+    <h3 style="font-size:.78rem; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin-bottom:1rem; font-weight:600;">Research Experience</h3>
+
+    <div class="exp-card">
+      <div class="role">Research Associate (ICSSR Project)</div>
+      <div class="institution">CMS Business School, JAIN (Deemed-to-be-University), Bangalore</div>
+      <span class="period">March 2026 – September 2026 (Ongoing)</span>
+      <div class="subjects">
+        <strong>Project:</strong> "Impact of Menstrual Leave Policies on Working Women's Resilience in India" — Punyashloka Devi Ahilyabai Holkar Special Call for Women-Led Research, ICSSR (Ref. No. 151/WLD-2025-525/SCD)
+      </div>
+    </div>
+
+    <div class="exp-card">
+      <div class="role">Research Assistant (ICSSR Project)</div>
+      <div class="institution">Shikshan Maharshi Guruvarya R.G. Shinde Mahavidyalaya, Maharashtra</div>
+      <span class="period">January 2025 – December 2025</span>
+      <div class="subjects">
+        <strong>Project:</strong> "Enhancing the Reach of a Scalable Management Framework for Solar Energy Deployment" — ICSSR, New Delhi (Grant No.: 08/2024-25/SES/OBC/RP/ICSSR · Funding: ₹8,00,000)
+      </div>
+    </div>
+
+    <h3 style="font-size:.78rem; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin: 1.8rem 0 1rem; font-weight:600;">Teaching Experience</h3>
+
+    <div class="exp-card">
+      <div class="role">Guest Faculty</div>
+      <div class="institution">University Evening College, Mangalore</div>
+      <span class="period">January 2023 – September 2024</span>
+      <div class="subjects"><strong>Programme:</strong> B.Com</div>
+      <div class="tag-list">
+        <span class="tag">Financial Accounting</span>
+        <span class="tag">Financial Management</span>
+        <span class="tag">Business Statistics</span>
+        <span class="tag">Artificial Intelligence</span>
+        <span class="tag">Digital Fluency</span>
+        <span class="tag">Cost & Management Accounting</span>
+        <span class="tag">Marketing Management</span>
+        <span class="tag">Auditing</span>
+      </div>
+    </div>
+
+    <div class="exp-card">
+      <div class="role">Assistant Professor</div>
+      <div class="institution">Sri Ramakrishna College, Mangalore</div>
+      <span class="period">July 2016 – January 2023</span>
+      <div class="subjects"><strong>Programmes:</strong> B.Com &amp; BBA</div>
+      <div class="tag-list">
+        <span class="tag">Business Tax</span>
+        <span class="tag">Financial Accounting</span>
+        <span class="tag">Financial Management</span>
+        <span class="tag">Income Tax</span>
+        <span class="tag">Cost & Management Accounting</span>
+        <span class="tag">Marketing Management</span>
+        <span class="tag">Auditing</span>
+        <span class="tag">Artificial Intelligence</span>
+      </div>
+    </div>
+
+    <div class="exp-card">
+      <div class="role">Guest Faculty</div>
+      <div class="institution">University Evening College, Mangalore</div>
+      <span class="period">August 2015 – July 2016</span>
+      <div class="subjects"><strong>Programme:</strong> M.Com</div>
+      <div class="tag-list">
+        <span class="tag">Corporate Tax Planning</span>
+        <span class="tag">Cost & Management Accounting</span>
+        <span class="tag">Entrepreneurship Development</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section" id="education">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <h2>Education</h2>
+    </div>
+
+    <div class="edu-grid">
+      <div class="edu-card" style="border-top:3px solid var(--gold);">
+        <div class="degree">Ph.D. in Commerce</div>
+        <div class="college">Mangalore University</div>
+        <div style="font-size:.8rem; color:var(--muted); margin-bottom:.4rem; line-height:1.5;">Role of Education on Entrepreneurship Development: A Study</div>
+        <div class="meta"><span class="year">2024</span><span>Mangalore University</span></div>
+      </div>
+      <div class="edu-card">
+        <div class="degree">M.Com</div>
+        <div class="college">University College Mangalore</div>
+        <div class="meta"><span class="year">2015</span><span>69.23%</span></div>
+      </div>
+      <div class="edu-card">
+        <div class="degree">B.Com (Computer Application)</div>
+        <div class="college">Canara First Grade College, Mangalore</div>
+        <div class="meta"><span class="year">2013</span><span>70%</span></div>
+      </div>
+      <div class="edu-card">
+        <div class="degree">PGDCA</div>
+        <div class="college">Indian Institute of Skill Development and Training</div>
+        <div class="meta"><span class="year">2022</span><span>72.86%</span></div>
+      </div>
+      <div class="edu-card">
+        <div class="degree">Diploma in Tally with GST</div>
+        <div class="college">Indian Institute of Skill Development and Training</div>
+        <div class="meta"><span class="year">2023</span><span>83.57%</span></div>
+      </div>
+      <div class="edu-card">
+        <div class="degree">P.U.C.</div>
+        <div class="college">Padua Pre-University College, Mangalore</div>
+        <div class="meta"><span class="year">2010</span><span>86.33%</span></div>
+      </div>
+      <div class="edu-card">
+        <div class="degree">S.S.L.C.</div>
+        <div class="college">Padua High School, Mangalore</div>
+        <div class="meta"><span class="year">2008</span><span>80.32%</span></div>
+      </div>
+    </div>
+
+    <div style="margin-top:2.2rem;">
+      <h3 style="font-family:'Playfair Display',serif; font-size:1.1rem; color:var(--navy); margin-bottom:1.1rem;">Qualifying Examinations</h3>
+      <div class="tag-list">
+        <span class="tag gold">UGC-NET — Lectureship (Lifetime) · 2019</span>
+        <span class="tag gold">KSET — Lectureship (Lifetime) · 2016</span>
+        <span class="tag gold">IBPS — Regional Rural Bank · 2014</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section class="section" id="publications">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <h2>Research Publications</h2>
+    </div>
+    <div style="display:flex; gap:.6rem; flex-wrap:wrap; margin-bottom:1.8rem;">
+      <span class="tag gold">19 Total Publications</span>
+      <span class="tag gold">1 Scopus Q1</span>
+      <span class="tag gold">2 Scopus Q2</span>
+      <span class="tag gold">Web of Science</span>
+      <span class="tag gold">ABDC-C Listed</span>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">01</span>
+      <div>
+        <div class="pub-title">Entrepreneurship education and entrepreneurial intention: mediating effects of technical skills, technological advancement, and entrepreneurial mindset</div>
+        <div class="pub-authors">Raghavendra, Sandhya M., Prabhu R., Rao S. J., &amp; Roopesh · 2026</div>
+        <div class="pub-meta">
+          <span class="tag gold">Scopus Q2</span><span class="tag">Web of Science</span><span class="tag">ABDC-C</span><span class="tag">First Author</span>
+          <a class="pub-link" href="https://doi.org/10.1108/HESWBL-09-2025-0417" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">02</span>
+      <div>
+        <div class="pub-title">Sustainability driven strategy in MSMEs based on ESG and entrepreneurial orientation in smart cities</div>
+        <div class="pub-authors">Sandhya M., Devkate B.N., Raghavendra R., et al. · 2026</div>
+        <div class="pub-meta">
+          <span class="tag gold">Scopus Q1</span><span class="tag">Web of Science</span>
+          <a class="pub-link" href="https://doi.org/10.1007/s43621-026-03401-8" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">03</span>
+      <div>
+        <div class="pub-title">Determinants of Solar PV Adoption Among Micro-Entrepreneurs in India: A Conceptual Framework</div>
+        <div class="pub-authors">M. S., Raghavendra R., &amp; J. Rao S. · 2026</div>
+        <div class="pub-meta">
+          <span class="tag">Corresponding Author</span>
+          <a class="pub-link" href="https://doi.org/10.62674/ijabmr.2026.v3i04.002" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">04</span>
+      <div>
+        <div class="pub-title">Behavioural and Cognitive Drivers of Entrepreneurial Intention among MBA Students in Karnataka, India</div>
+        <div class="pub-authors">Raghavendra R., Suvarni S., &amp; Deeksha D. · 2026</div>
+        <div class="pub-meta">
+          <span class="tag">First &amp; Corresponding Author</span>
+          <a class="pub-link" href="https://doi.org/10.62674/ijabmr.2026.v3i04.005" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">05</span>
+      <div>
+        <div class="pub-title">Beyond Rating Accuracy: Organisational Justice and the Social Context of Performance Appraisal in Banking</div>
+        <div class="pub-authors">Raghavendra R., &amp; Kumar R. · 2026</div>
+        <div class="pub-meta">
+          <span class="tag">First &amp; Corresponding Author</span>
+          <a class="pub-link" href="https://doi.org/10.62674/iijassah.2026.v2i2.008" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">06</span>
+      <div>
+        <div class="pub-title">The effect of post-merger technological integration on customer satisfaction and continuance intention in the Indian banking sector</div>
+        <div class="pub-authors">Kumar R., Madhava S., Ganesh A., Prabhu R., &amp; Raghavendra · 2025</div>
+        <div class="pub-meta">
+          <span class="tag gold">Scopus Q2</span><span class="tag">Web of Science</span><span class="tag">ABDC-C</span>
+          <a class="pub-link" href="https://doi.org/10.1108/JEAS-04-2025-0236" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">07</span>
+      <div>
+        <div class="pub-title">Adoption of Climate-Smart Agriculture Technologies by Agripreneurs: An Integrated DOI and TAM Approach</div>
+        <div class="pub-authors">Suvarni S., Deeksha D., &amp; Raghavendra · 2025</div>
+        <div class="pub-meta">
+          <span class="tag">Corresponding Author</span>
+          <a class="pub-link" href="https://ejournal.svgacademy.org/index.php/ijabmr/article/view/215/254" target="_blank">View ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">08</span>
+      <div>
+        <div class="pub-title">A Study on Consumer Satisfaction and Repurchase Intention in E-Commerce in Dakshina Kannada, Karnataka, India</div>
+        <div class="pub-authors">Raghavendra R., &amp; Sheethal K. · 2025</div>
+        <div class="pub-meta">
+          <span class="tag">First &amp; Corresponding Author</span>
+          <a class="pub-link" href="https://doi.org/10.70112/ajms-2025.14.2.4281" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">09</span>
+      <div>
+        <div class="pub-title">Investment Intentions Among Early-Career Professionals in Dakshina Kannada District in India: A Behavioral Perspective</div>
+        <div class="pub-authors">Raghavendra, Naik K., &amp; Prabhu V. · 2025</div>
+        <div class="pub-meta">
+          <span class="tag">First &amp; Corresponding Author</span>
+          <a class="pub-link" href="https://doi.org/10.62674/ijabmr.2025.v2i04.003" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">10</span>
+      <div>
+        <div class="pub-title">Future Research Directions for Expectation Confirmation Theory in Cross-Cultural and Emerging Digital Environments</div>
+        <div class="pub-authors">Raghavendra R., &amp; Yashwini · 2025</div>
+        <div class="pub-meta">
+          <span class="tag">First &amp; Corresponding Author</span>
+          <a class="pub-link" href="https://doi.org/10.70112/arss-2025.14.1.4288" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">11</span>
+      <div>
+        <div class="pub-title">The Impact of Expectation Confirmation and Trust on the Continuance Intention of Consumers in Smart Home Technologies: A Study in Karnataka</div>
+        <div class="pub-authors">Raghavendra R. · 2025</div>
+        <div class="pub-meta"><span class="tag">Sole &amp; Corresponding Author</span><span style="font-size:.8rem; color:var(--muted);">Karnataka State Higher Education Academy</span></div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">12</span>
+      <div>
+        <div class="pub-title">Factors Influencing Teachers' Use of Digital Learning Resources in Dakshina Kannada, India: A UTAUT2 Analysis</div>
+        <div class="pub-authors">Raghavendra, Suvarni, &amp; Deeksha · 2025</div>
+        <div class="pub-meta">
+          <span class="tag">First &amp; Corresponding Author</span>
+          <a class="pub-link" href="https://doi.org/10.5281/zenodo.15378850" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">13</span>
+      <div>
+        <div class="pub-title">Factors Influencing Behavioural Intention to Use DigiLocker Among Users in Mangaluru City: An Extended Technology Acceptance Model Approach</div>
+        <div class="pub-authors">Raghavendra R., &amp; Shruthi N. · 2025</div>
+        <div class="pub-meta">
+          <span class="tag">First &amp; Corresponding Author</span>
+          <a class="pub-link" href="https://doi.org/10.5281/zenodo.14854760" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">14</span>
+      <div>
+        <div class="pub-title">Determinants of Green Consumer Behavior: Psychological, Social, Economic, and Contextual Factors</div>
+        <div class="pub-authors">Raghavendra R., &amp; Diddimani M. · 2025</div>
+        <div class="pub-meta">
+          <span class="tag">First &amp; Corresponding Author</span>
+          <a class="pub-link" href="https://doi.org/10.70112/arss-2025.14.1.4286" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">15</span>
+      <div>
+        <div class="pub-title">Entrepreneurial intentions of Indian university students: A framework of individual, contextual, and educational factors</div>
+        <div class="pub-authors">Raghavendra R., &amp; Shivaprasad · 2024</div>
+        <div class="pub-meta">
+          <span class="tag">First &amp; Corresponding Author</span>
+          <a class="pub-link" href="https://doi.org/10.29121/granthaalayah.v12.i11.2024" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">16</span>
+      <div>
+        <div class="pub-title">Integrating advanced technologies in retail: A conceptual framework for enhancing consumer experience and trust</div>
+        <div class="pub-authors">Raghavendra R., &amp; Eswar M. G. · 2024</div>
+        <div class="pub-meta">
+          <span class="tag">First &amp; Corresponding Author</span>
+          <a class="pub-link" href="https://doi.org/10.29121/ijetmr.v11.i10.2024" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">17</span>
+      <div>
+        <div class="pub-title">Factors influencing Unified Payments Interface adoption among hawkers in Mangaluru: An extended technology acceptance model approach</div>
+        <div class="pub-authors">Raghavendra R., &amp; Aparna K. · 2024</div>
+        <div class="pub-meta">
+          <span class="tag">First &amp; Corresponding Author</span>
+          <a class="pub-link" href="https://doi.org/10.5958/2249-6300.2024.00045.2" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">18</span>
+      <div>
+        <div class="pub-title">Exploring the synergies between digital transformation, environmental proactivity, and green innovation for sustainable business practices</div>
+        <div class="pub-authors">Raghavendra R., &amp; Sheethal K. · 2024</div>
+        <div class="pub-meta">
+          <span class="tag">First &amp; Corresponding Author</span>
+          <a class="pub-link" href="https://doi.org/10.5958/2249-6300.2024.00031.2" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-num">19</span>
+      <div>
+        <div class="pub-title">Entrepreneurship education: A glimpse on select entrepreneurial educational institutions</div>
+        <div class="pub-authors">Raghavendra R., &amp; Uday Kumar M. A. · 2022</div>
+        <div class="pub-meta">
+          <span class="tag">First &amp; Corresponding Author</span>
+          <a class="pub-link" href="https://doi.org/10.36948/ijfmr.2022.v04i06.1228" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" id="skills">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <h2>Skills &amp; Tools</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-title">Statistical Research Tools</div>
+        <div class="tag-list">
+          <span class="tag">SPSS</span><span class="tag">SPSS AMOS</span><span class="tag">SmartPLS 4</span><span class="tag">Jamovi</span><span class="tag">PLS-SEM</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-title">Computing & Productivity</div>
+        <div class="tag-list">
+          <span class="tag">MS Office</span><span class="tag">Tally with GST</span><span class="tag">PGDCA</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-title">Research Skills</div>
+        <div class="tag-list">
+          <span class="tag">Literature Review</span><span class="tag">Questionnaire Design</span><span class="tag">Data Collection</span><span class="tag">Report Writing</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-title">Languages Known</div>
+        <div class="tag-list">
+          <span class="tag">English</span><span class="tag">Kannada</span><span class="tag">Hindi</span><span class="tag">Tulu</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:2rem">
+      <h3 style="font-family:'Playfair Display',serif; font-size:1.1rem; color:var(--navy); margin-bottom:1rem;">Certification Courses</h3>
+      <div class="edu-grid">
+        <div class="edu-card"><div class="degree">SmartPLS 4 for Research & Data Analysis</div><div class="college">Scholarsight Learning, Udemy</div><div class="meta"><span class="year">2025</span></div></div>
+        <div class="edu-card"><div class="degree">SPSS AMOS</div><div class="college">Scholarsight Learning, Udemy</div><div class="meta"><span class="year">2024</span></div></div>
+        <div class="edu-card"><div class="degree">Financial Accounting and Analysis</div><div class="college">NTA (SWAYAM)</div><div class="meta"><span class="year">2022</span></div></div>
+        <div class="edu-card"><div class="degree">Corporate Tax Planning</div><div class="college">NTA (SWAYAM)</div><div class="meta"><span class="year">2022</span></div></div>
+        <div class="edu-card"><div class="degree">SPSS</div><div class="college">Scholarsight Learning, Udemy</div><div class="meta"><span class="year">2021</span></div></div>
+        <div class="edu-card"><div class="degree">Accounting 101: IFRS</div><div class="college">Udemy</div><div class="meta"><span class="year">2021</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="section" id="events">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-number">06</span>
+      <h2>Resource Person &amp; Key Speaker</h2>
+    </div>
+
+    <div class="event-item">
+      <div class="event-dot"></div>
+      <div class="event-text"><strong>Entrepreneurship Development Programme</strong> — "Aptitude for Budding Entrepreneurs", School of Commerce, Finance and Accountancy, St Aloysius (Deemed to be University), Mangaluru · <em>March 26, 2026</em></div>
+    </div>
+    <div class="event-item">
+      <div class="event-dot"></div>
+      <div class="event-text"><strong>National Workshop — "From Algorithms to Policy: The Tech-Driven Evolution of Political Science"</strong> — Sessions on SPSS, SmartPLS/SEM, Cybersecurity &amp; Political Ethics · Government College of Arts, Science &amp; Commerce, Goa · <em>January 28, 2026</em></div>
+    </div>
+    <div class="event-item">
+      <div class="event-dot"></div>
+      <div class="event-text"><strong>Guest Talk — "Entrepreneurship Essentials for the Next Generation"</strong> · Department of BBA, Institute of Management and Commerce, Srinivas University, Mangalore · <em>June 28, 2025</em></div>
+    </div>
+    <div class="event-item">
+      <div class="event-dot"></div>
+      <div class="event-text"><strong>UGC NET/SLET Preparation Session</strong> — Core concepts in Management, HRM, and Marketing · Government First Grade College, Carstreet, Mangaluru · <em>June 14, 2025</em></div>
+    </div>
+    <div class="event-item">
+      <div class="event-dot"></div>
+      <div class="event-text"><strong>Orientation Program on Research Methodology</strong> · Alvas College, Moodbidre · <em>February 27, 2025</em></div>
+    </div>
+    <div class="event-item">
+      <div class="event-dot"></div>
+      <div class="event-text"><strong>Keynote — "Cultivating Community Engagement and Leadership"</strong> · Yenapoya College, Mangaluru · <em>July 15, 2024</em></div>
+    </div>
+    <div class="event-item">
+      <div class="event-dot"></div>
+      <div class="event-text"><strong>Resource Session — "Awareness on Entrepreneurship"</strong> · Sri Ramakrishna College, Mangaluru · <em>February 10, 2024</em></div>
+    </div>
+    <div class="event-item">
+      <div class="event-dot"></div>
+      <div class="event-text"><strong>Multiple keynote/resource sessions</strong> on Youth Day, NSS Orientation, Career Opportunities in Commerce, and Environmental Awareness at various institutions · <em>2022–2024</em></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact" style="background:var(--section-alt);">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-number">07</span>
+      <h2>Contact</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </div>
+        <div>
+          <div class="contact-label">Email</div>
+          <div class="contact-value"><a href="mailto:dr.raghavendra23@gmail.com">dr.raghavendra23@gmail.com</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        </div>
+        <div>
+          <div class="contact-label">Mobile</div>
+          <div class="contact-value">+91-9844817479</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </div>
+        <div>
+          <div class="contact-label">LinkedIn</div>
+          <div class="contact-value"><a href="https://www.linkedin.com/in/dr-raghavendra-899082114" target="_blank">View Profile ↗</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+        </div>
+        <div>
+          <div class="contact-label">Location</div>
+          <div class="contact-value">Bengaluru, Karnataka, India</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3" stroke="white" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div>
+          <div class="contact-label">ORCID</div>
+          <div class="contact-value"><a href="https://orcid.org/0000-0002-2130-2476" target="_blank">0000-0002-2130-2476 ↗</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20A10 10 0 0 0 12 2zm-1 17.93V18a1 1 0 0 0-1-1H8a3 3 0 0 1-3-3v-1l5-5 1 1-4 4h2a3 3 0 0 1 3 3v2.93z"/></svg>
+        </div>
+        <div>
+          <div class="contact-label">Scopus Author ID</div>
+          <div class="contact-value">60623830600</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 <span>Dr. Raghavendra</span> · Academic &amp; Researcher · Commerce, Management &amp; Entrepreneurship</p>
+</footer>
+
+</body>
+</html>
